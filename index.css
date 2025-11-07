@@ -1,0 +1,68 @@
+html,body{
+    margin: 0;
+    height: 100%;
+    font-size: 13pt;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background: lightcyan;
+}
+:focus{
+outline: none;
+}
+section{
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+section .panel{
+    height: 450px;
+    width: 350px;
+    background: white;
+    box-shadow: 0 10px 20px #ccc;
+    border-radius: 12px;
+    padding: 20px;
+   display: flex;
+   flex-direction: column;
+   
+}
+section .panel .caption{
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+section .panel input{
+    height: 40px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+section .panel .operators{
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;  
+
+}
+section .panel .operators button {
+  width: 40px;
+  height: 30px;
+  background: #E3F2FD; 
+  color: #0D47A1;      
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+}
+
+section .panel .operators button:hover {
+  background: #64B5F6; 
+  color: white;
+  transform: translateY(-4px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+section .panel .result{
+    text-align: center;
+    font-size: 15pt;
+    font-weight: bold;
+    margin-top: 30px;
+}
